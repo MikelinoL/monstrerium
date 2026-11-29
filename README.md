@@ -1,7 +1,7 @@
 # MONSTRERIUM
 ### Raise a companion. Train a fighter.
 
-[Play the browser beta](https://monstrerium.me/) · [Get the Android beta](https://github.com/MikelinoL/monstrerium/releases/tag/v0.40.3-beta) · [Visit the arena](https://monstrerium.online/) · [Follow development on Reddit](https://www.reddit.com/user/Monstrerium/)
+[Play the browser beta](https://monstrerium.me/) · [Get the Android beta](https://github.com/MikelinoL/monstrerium/releases/tag/v0.40.3-beta) · [Try on iPhone or iPad via TestFlight](https://testflight.apple.com/join/8ZEgzDz4) · [Visit the arena](https://monstrerium.online/) · [Follow development on Reddit](https://www.reddit.com/user/Monstrerium/)
 
 Every fighter starts with an egg.
 
@@ -51,7 +51,7 @@ Our longer-term direction is a more detailed 3D world: more believable creatures
 
 - **Browser:** [play at monstrerium.me](https://monstrerium.me/).
 - **Android:** [download the signed 0.40.3 beta APK](https://github.com/MikelinoL/monstrerium/releases/tag/v0.40.3-beta). Internet access and a verified account are required. Installation notes and the checksum are included with the release.
-- **iPhone:** testing is managed through TestFlight; [contact us](mailto:mail@monstrerium.me) about availability.
+- **iPhone and iPad:** [join the MONSTRERIUM beta on TestFlight](https://testflight.apple.com/join/8ZEgzDz4). Open the invitation on your device, install TestFlight if needed, then accept the invitation to install the game.
 - **Spectators:** [open the arena](https://monstrerium.online/).
 
 For a first visit, choose and name a monster, complete a care action, then fully close and reopen the game. Does the same monster return with the same name and XP? After that, tell us what you wanted to do next.
