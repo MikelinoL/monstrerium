@@ -1,13 +1,13 @@
 # MONSTRERIUM
 ### Raise a companion. Train a fighter.
 
-[Play the browser beta](https://monstrerium.me/) · [Get the Android beta](https://github.com/MikelinoL/monstrerium/releases/tag/v0.40.3-beta) · [Try on iPhone or iPad via TestFlight](https://testflight.apple.com/join/8ZEgzDz4) · [Visit the arena](https://monstrerium.online/) · [Follow development on Reddit](https://www.reddit.com/user/Monstrerium/)
+[Play the browser beta](https://monstrerium.me/) · [Get the Android beta](https://github.com/MikelinoL/monstrerium/releases/tag/v0.40.3-beta) · [Download on the App Store](https://apps.apple.com/app/id6836223688) · [Visit the arena](https://monstrerium.online/) · [Follow development on Reddit](https://www.reddit.com/user/Monstrerium/)
 
 Every fighter starts with an egg.
 
 In MONSTRERIUM, you meet your monster before it has won a match or learned a technique. You choose its egg, give it a name, and begin with the small things: a meal, a game, a wash, a place to rest. Over time, the creature you care for becomes the fighter you take into the arena.
 
-This is a free beta for browsers and Android, with iPhone testing through TestFlight. The project is being built around one idea: **the monster in the arena should be the companion you raised.**
+MONSTRERIUM is free on iPhone and iPad. The browser and Android versions are available in beta. The project is being built around one idea: **the monster in the arena should be the companion you raised.**
 
 ## The first chapter: someone to look after
 
@@ -51,7 +51,7 @@ Our longer-term direction is a more detailed 3D world: more believable creatures
 
 - **Browser:** [play at monstrerium.me](https://monstrerium.me/).
 - **Android:** [download the signed 0.40.3 beta APK](https://github.com/MikelinoL/monstrerium/releases/tag/v0.40.3-beta). Internet access and a verified account are required. Installation notes and the checksum are included with the release.
-- **iPhone and iPad:** [join the MONSTRERIUM beta on TestFlight](https://testflight.apple.com/join/8ZEgzDz4). Open the invitation on your device, install TestFlight if needed, then accept the invitation to install the game.
+- **iPhone and iPad:** [Download MONSTRERIUM on the App Store](https://apps.apple.com/app/id6836223688). For beta testing, [join on TestFlight](https://testflight.apple.com/join/8ZEgzDz4).
 - **Spectators:** [open the arena](https://monstrerium.online/).
 
 For a first visit, choose and name a monster, complete a care action, then fully close and reopen the game. Does the same monster return with the same name and XP? After that, tell us what you wanted to do next.
