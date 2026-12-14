@@ -1,7 +1,7 @@
 # MONSTRERIUM
 ### Raise a companion. Train a fighter.
 
-[Play the browser beta](https://monstrerium.me/) · [Get the Android beta](https://github.com/MikelinoL/monstrerium/releases/tag/v0.40.3-beta) · [Download on the App Store](https://apps.apple.com/app/id6836223688) · [Visit the arena](https://monstrerium.online/) · [Follow development on Reddit](https://www.reddit.com/user/Monstrerium/)
+[Play the browser beta](https://monstrerium.me/) · [Join the Android playtest](https://github.com/MikelinoL/monstrerium/issues/1) · [Download on the App Store](https://apps.apple.com/app/id6836223688) · [Visit the arena](https://monstrerium.online/) · [Follow development on Reddit](https://www.reddit.com/user/Monstrerium/)
 
 Every fighter starts with an egg.
 
@@ -50,7 +50,7 @@ Our longer-term direction is a more detailed 3D world: more believable creatures
 ## Start your own monster's story
 
 - **Browser:** [play at monstrerium.me](https://monstrerium.me/).
-- **Android:** [download the signed 0.40.3 beta APK](https://github.com/MikelinoL/monstrerium/releases/tag/v0.40.3-beta). Internet access and a verified account are required. Installation notes and the checksum are included with the release.
+- **Android on Google Play:** [request access to the 0.40.16 internal test](https://github.com/MikelinoL/monstrerium/issues/1). Access is added manually.\n- **Android APK:** [download the signed 0.40.3 beta APK](https://github.com/MikelinoL/monstrerium/releases/tag/v0.40.3-beta). Internet access and a verified account are required. Installation notes and the checksum are included with the release.
 - **iPhone and iPad:** [Download MONSTRERIUM on the App Store](https://apps.apple.com/app/id6836223688). For beta testing, [join on TestFlight](https://testflight.apple.com/join/8ZEgzDz4).
 - **Spectators:** [open the arena](https://monstrerium.online/).
 
